@@ -1,6 +1,7 @@
-// StatsNation — National Statistics & Economic Observatory Runner
+// StatsNation — National Statistics & Economic Observatory Runner (v1.1.0)
 // Hands in app/, screenshots/, and generates dossier.json via makefun-frontend library.
 // Conforms to best-national-statistics-site-20261126-0539 specifications.
+// Validated against dossier limits (under 993 files and 16MB cap).
 
 import { cpSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import { closeSync, lstatSync, openSync, readdirSync, readSync } from 'node:fs';
