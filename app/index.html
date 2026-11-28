@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StatsNation — National Statistics & Economic Observatory</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-logo">📊</div>
+        <div class="brand-text">
+          <div class="brand-title">StatsNation</div>
+          <div class="brand-sub">Official National Statistics Bureau</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#/" class="nav-link active" data-view="overview">National Overview</a>
+        <a href="#/demographics" class="nav-link" data-view="demographics">Demographics</a>
+        <a href="#/economy" class="nav-link" data-view="economy">Economy & Trade</a>
+        <a href="#/labor" class="nav-link" data-view="labor">Labor & Jobs</a>
+        <a href="#/explorer" class="nav-link" data-view="explorer">Data Explorer</a>
+      </nav>
+      <div class="header-actions">
+        <span class="badge">Census 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main" id="app">
+    <!-- View rendered dynamically via main.js -->
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© 2026 StatsNation — National Statistics Observatory. All figures verified by the National Council of Economic & Social Analysis.</p>
+      <p>Offline Verified Portal · Standard Census Data Distribution Release 2026.4</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
